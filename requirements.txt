@@ -1,0 +1,12 @@
+pandas
+numpy==1.26.4
+scipy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+shap
+numba==0.60.0
+llvmlite==0.43.0
+joblib
+jupyter
